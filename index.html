@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoundFlow Studio Manager</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Theme Toggle -->
+    <button id="themeToggle" class="theme-toggle" aria-label="Cambiar tema">
+      <span class="theme-icon">🌙</span>
+    </button>
+
+    <div class="card" id="businessCard">
+
+      <!-- Header con avatar circular -->
+      <div class="card-header">
+        <div class="avatar">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4"
+               alt="Estudio de grabación"
+               id="avatarImg">
+        </div>
+
+        <div class="header-info">
+          <h1 id="studioName">Cargando...</h1>
+          <p class="title" id="studioId">Cargando...</p>
+          <p class="location" id="studioLocation">📍 Cargando...</p>
+        </div>
+      </div>
+
+      <!-- Descripción -->
+      <div class="card-section">
+        <h2>Sistema de Gestión del Estudio</h2>
+        <p id="studioDescription" class="bio">Cargando...</p>
+      </div>
+
+      <!-- Contacto -->
+      <div class="card-section">
+        <h2>Contacto del Estudio</h2>
+        <div class="contact-info">
+          <div class="contact-item">
+            📧 <span id="studioEmail">Cargando...</span>
+            <button id="copyBtn" class="btn btn-small">Copiar</button>
+          </div>
+          <div class="contact-item">
+            📱 <span id="studioPhone">Cargando...</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Funciones -->
+      <div class="card-section">
+        <h2>Funciones del Sistema</h2>
+        <div id="itemsList" class="skills-list">Cargando...</div>
+        <button id="toggleItemsBtn" class="btn btn-secondary">Mostrar más</button>
+      </div>
+
+      <!-- Redes -->
+      <div class="card-section">
+        <h2>Redes del Estudio</h2>
+        <div id="linksContainer" class="social-links">Cargando...</div>
+      </div>
+
+      <!-- Estadísticas -->
+      <div class="card-section">
+        <h2>Estadísticas en Tiempo Real</h2>
+        <div id="statsContainer" class="stats-grid">Cargando...</div>
+      </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Sistema interactivo del estudio de grabación 🎵</p>
+      <p class="small">Proyecto JavaScript ES2023</p>
+    </footer>
+
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast">
+    <span id="toastMessage"></span>
+  </div>
+
+  <script src="starter/script.js"></script>
+</body>
+</html>
